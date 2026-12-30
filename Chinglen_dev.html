@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>chinglen-program — Portfolio</title>
+<style>
+  :root {
+    --bg: #0a0a08;
+    --surface: #111110;
+    --border: #222220;
+    --accent: #e8ff47;
+    --accent2: #ff6b35;
+    --accent3: #47c8ff;
+    --text: #f0ede8;
+    --muted: #8a867c;
+    --card: #161614;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    min-height: 100vh;
+  }
+  header {
+    padding: 28px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+  }
+  .logo { font-weight: 800; font-size: 18px; letter-spacing: 0.5px; }
+  .logo span { color: var(--accent); }
+  header a.gh {
+    color: var(--text); text-decoration: none; font-size: 14px;
+    border: 1px solid var(--border); padding: 8px 16px; border-radius: 8px;
+    transition: all .2s;
+  }
+  header a.gh:hover { border-color: var(--accent); color: var(--accent); }
+  .hero { padding: 90px 48px 60px; max-width: 1000px; margin: 0 auto; }
+  .hero h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+  }
+  .hero h1 em { color: var(--accent); font-style: normal; }
+  .hero p { margin-top: 18px; color: var(--muted); font-size: 17px; max-width: 560px; line-height: 1.6; }
+  .stats { display: flex; gap: 32px; margin-top: 34px; flex-wrap: wrap; }
+  .stat b { font-size: 26px; color: var(--accent3); display: block; }
+  .stat small { color: var(--muted); font-size: 13px; }
+  .grid {
+    max-width: 1000px; margin: 30px auto 80px; padding: 0 48px;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 12px;
+    transition: transform .2s, border-color .2s;
+  }
+  .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+  .tag {
+    align-self: flex-start; font-size: 11px; letter-spacing: 1px; text-transform: uppercase;
+    color: var(--accent); border: 1px solid rgba(232,255,71,.3); padding: 4px 10px; border-radius: 999px;
+  }
+  .card h3 { font-size: 20px; }
+  .card p { color: var(--muted); font-size: 14px; line-height: 1.55; flex: 1; }
+  .card .links { display: flex; gap: 10px; margin-top: 4px; }
+  .card .links a {
+    text-decoration: none; font-size: 13px; padding: 8px 14px; border-radius: 8px;
+    border: 1px solid var(--border); color: var(--text); transition: all .2s;
+  }
+  .card .links a.live:hover { background: var(--accent); color: #0a0a08; border-color: var(--accent); }
+  .card .links a.code:hover { border-color: var(--accent3); color: var(--accent3); }
+  .meta { font-size: 12px; color: var(--muted); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 48px; color: var(--muted); font-size: 13px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  }
+  footer a { color: var(--accent3); text-decoration: none; }
+  @media (max-width: 640px) {
+    header, .hero, .grid, footer { padding-left: 22px; padding-right: 22px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">chinglen<span>.</span>dev</div>
+  <a class="gh" href="https://github.com/chinglen-program" target="_blank" rel="noopener">GitHub &nearr;</a>
+</header>
+
+<section class="hero">
+  <h1>Websites I've<br><em>built &amp; shipped.</em></h1>
+  <p>A showcase of every web project I've created — from concept to deployed code. Everything is open source on GitHub.</p>
+  <div class="stats">
+    <div class="stat"><b>2</b><small>Projects</small></div>
+    <div class="stat"><b>HTML/CSS/JS</b><small>Tech stack</small></div>
+    <div class="stat"><b>100%</b><small>Open source</small></div>
+  </div>
+</section>
+
+<main class="grid">
+  <article class="card">
+    <span class="tag">Featured</span>
+    <h3>IdeaForge — Hey</h3>
+    <p>A dark-themed business intelligence web app for analyzing and refining business ideas. Sleek neon-accent UI with a noise-texture finish.</p>
+    <div class="meta">HTML · Updated Mar 2026</div>
+    <div class="links">
+      <a class="code" href="https://github.com/chinglen-program/Hey" target="_blank" rel="noopener">View code</a>
+      <a class="live" href="https://chinglen-program.github.io/Hey/Hey/Index.html" target="_blank" rel="noopener">Live site &nearr;</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <span class="tag">Tool</span>
+    <h3>Forge Idea — Business Idea Analyzer</h3>
+    <p>A standalone analyzer for evaluating business ideas, built as a single-file HTML app you can run anywhere.</p>
+    <div class="meta">HTML · Updated Mar 2026</div>
+    <div class="links">
+      <a class="code" href="https://github.com/chinglen-program/Forge-idea" target="_blank" rel="noopener">View code</a>
+      <a class="live" href="https://chinglen-program.github.io/Forge-idea/business-idea-analyzer.html" target="_blank" rel="noopener">Live site &nearr;</a>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div>© 2026 chinglen-program</div>
+  <div><a href="https://github.com/chinglen-program" target="_blank" rel="noopener">github.com/chinglen-program</a></div>
+</footer>
+</body>
+</html>
